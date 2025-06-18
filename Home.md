@@ -23,8 +23,3 @@ This project explores:
 7. [Comparison & Analysis](Comparison)  
 8. [References & Further Reading](References)
 
----
-
-> _© 2025 Your Name · [GitHub Repo][repo] · License: MIT_
-
-[repo]: https://github.com/shiivashaakeri/Dynamic-Programming-MultiAgent-Trajectory-Optimiziation
