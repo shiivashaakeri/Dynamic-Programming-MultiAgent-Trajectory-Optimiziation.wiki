@@ -1,7 +1,3 @@
----
-sidebar: auto
----
-
 # 🚀 Multi-Agent SCvx Trajectory Optimization
 
 This project explores:
@@ -13,11 +9,6 @@ This project explores:
 > • Decentralized collision-avoidance  
 > • Rigorous convergence metrics  
 > • Flexible cost-weight tuning
-
-<p align="center">
-  <img src="img/overview-diagram.png" width="600"/>
-  <br/><em>High-level architecture</em>
-</p>
 
 ---
 
