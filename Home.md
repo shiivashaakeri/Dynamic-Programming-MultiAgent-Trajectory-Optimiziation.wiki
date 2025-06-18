@@ -1,7 +1,6 @@
 Welcome to **Dynamic Programming for Multi-Agent Trajectory Optimization**!  
 This project implements three complementary frameworks for generating safe, smooth, and efficient motion plans for teams of unicycle-type robots:
 
-> **Elevator Pitch:**  
 > We leverage Successive Convexification (SCvx) to solve single-agent nonlinear trajectory problems, then scale to multi-agent settings via  
 > 1. **SCvx + ADMM**: distributes the coupling through an ADMM loop,  
 > 2. **SCvx + Game (Nash IBR)**: uses iterative best-response games to find a Nash equilibrium.  
