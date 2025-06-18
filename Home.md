@@ -27,6 +27,4 @@ This project implements three complementary frameworks for generating safe, smoo
 
 ---
 
-> _“Whether you’re exploring nonlinear single-agent MPC or tackling multi-robot coordination, this repository offers a modular, extensible toolbox — perfect for research, teaching, or real-world testing.”_
-
 **Next**: head over to the [Background & Motivation](Background-&-Motivation) page to learn why we chose Successive Convexification and game-theoretic methods.  
