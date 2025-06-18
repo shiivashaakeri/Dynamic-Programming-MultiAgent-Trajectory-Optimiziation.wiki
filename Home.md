@@ -1,29 +1,39 @@
-Welcome to **Dynamic Programming for Multi-Agent Trajectory Optimization**!  
-This project implements three complementary frameworks for generating safe, smooth, and efficient motion plans for teams of unicycle-type robots:
+---
+sidebar: auto
+---
 
-> We leverage Successive Convexification (SCvx) to solve single-agent nonlinear trajectory problems, then scale to multi-agent settings via  
-> 1. **SCvx + ADMM**: distributes the coupling through an ADMM loop,  
-> 2. **SCvx + Game (Nash IBR)**: uses iterative best-response games to find a Nash equilibrium.  
-> Both approaches achieve collision avoidance, fast convergence, and tunable trade-offs between control effort, path length, and safety margins.
+# 🚀 Multi-Agent SCvx Trajectory Optimization
+
+This project explores:
+- **SCvx**: Successive convexification for non-convex trajectory planning  
+- **SCvx + ADMM**: Distributed multi-agent coordination via ADMM  
+- **SCvx + Nash-Game**: Iterative best-response to compute non-cooperative equilibria  
+
+> **Key features**  
+> • Decentralized collision-avoidance  
+> • Rigorous convergence metrics  
+> • Flexible cost-weight tuning
+
+<p align="center">
+  <img src="img/overview-diagram.png" width="600"/>
+  <br/><em>High-level architecture</em>
+</p>
 
 ---
 
-## 🔗 Quick Links
+## 📑 Contents
 
-1. **[Background & Motivation](Background-&-Motivation)**  
-2. **[Theory & Math](Theory-&-Math)**  
-3. **[Algorithms](Algorithms)**  
-   - [SCvx](Algorithms#SCvx)  
-   - [SCvx + ADMM](Algorithms#SCvx-+-ADMM)  
-   - [SCvx + Game (Nash IBR)](Algorithms#SCvx-+-Game-(Nash-IBR))  
-4. **[Code Architecture](Code-Architecture)**  
-5. **[Getting Started](Getting-Started)**  
-6. **[Experiments & Results](Experiments-&-Results)**  
-7. **[Comparison & Analysis](Comparison-&-Analysis)**  
-8. **[Parameter Tuning](Parameter-Tuning)**  
-9. **[FAQ & Troubleshooting](FAQ-&-Troubleshooting)**  
-10. **[Future Directions](Future-Directions)**  
+1. [Background & Motivation](Background-and-Motivation)  
+2. [Mathematical Formulation](Mathematical-Formulation)  
+3. [Code Architecture](Code-Architecture)  
+4. [SCvx + ADMM](SCvx-ADMM)  
+5. [SCvx + Nash-Game](SCvx-Nash-Game)  
+6. [Experimental Results](Experimental-Results)  
+7. [Comparison & Analysis](Comparison)  
+8. [References & Further Reading](References)
 
 ---
 
-**Next**: head over to the [Background & Motivation](Background-&-Motivation) page to learn why we chose Successive Convexification and game-theoretic methods.  
+> _© 2025 Your Name · [GitHub Repo][repo] · License: MIT_
+
+[repo]: https://github.com/shiivashaakeri/Dynamic-Programming-MultiAgent-Trajectory-Optimiziation
